@@ -45,6 +45,12 @@ The mean depth fell by about 54.2% in that comparison. The release record also r
 
 A sampled SSR data-access review identified potential inventory-dependent read amplification. The sample did not establish actual billing savings, baseline latency improvement or zero redundant reads. Google indexing, ranking and traffic improvements were not established by the graph comparison.
 
+## Public product example
+
+The founder supplied this [public editorial log dated December 7, 2026](https://raquelsynths.com/log-reader/2026-12-07-log) as a reader-facing example of the website after the November update. Readers can explore the page and look for editorial tags, related articles and navigation where available.
+
+This link is a public reference, not a test fixture or a new qualification result. Its current HTML, availability and indexing were not independently verified for this editorial update. It does not establish the historical graph metrics or prove a change in search-engine indexing. The independent example below remains synthetic.
+
 ## Independent illustrative example
 
 Consider a synthetic graph: Home links to Archive, Archive links to Article A, and Article A links to Article B. Adding an editorially relevant link from Archive to Article B reduces its shortest path from three edges to two. A breadth-first traversal can calculate this metric; a separate test should confirm that the link exists in initial SSR HTML.
