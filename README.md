@@ -4,7 +4,7 @@ Independent, public engineering case studies focused on technical decisions, qua
 
 ## Current status
 
-Documentation portfolio. The first case study is a bilingual, owner-authorized account of an AI-assisted software release. This repository contains no commercial application implementation.
+Documentation portfolio. Four bilingual, owner-authorized case studies cover storage persistence, editorial discovery, cloud cost governance and incremental software delivery. This repository contains no commercial application implementation.
 
 ## Scope
 
@@ -14,6 +14,9 @@ Case studies explain context, constraints, alternatives, decisions, evidence, an
 
 | ID | Study | Topics | Languages |
 | --- | --- | --- | --- |
+| 001 | When an S3 Lifecycle Policy Breaks SaaS Persistence | AWS S3, data integrity, backend, release engineering | [English](case-studies/001-cloud-storage/README.md) · [Português](case-studies/001-cloud-storage/README.pt-BR.md) |
+| 002 | When SEO Becomes an Engineering Problem | Angular SSR, discovery graphs, Firestore, QA | [English](case-studies/002-angular-ssr-seo/README.md) · [Português](case-studies/002-angular-ssr-seo/README.pt-BR.md) |
+| 003 | Building a Cloud FinOps Governance Framework | Cloud FinOps, reconciliation, observability, cost governance | [English](case-studies/003-cloud-finops/README.md) · [Português](case-studies/003-cloud-finops/README.pt-BR.md) |
 | 004 | Evolving a production SaaS while preserving legacy functionality | Software engineering, QA, release management, AI workflows, FinOps | [English](case-studies/004-saas-evolution/README.md) · [Português](case-studies/004-saas-evolution/README.pt-BR.md) |
 
 ## Editorial format
