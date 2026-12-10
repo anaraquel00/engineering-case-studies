@@ -4,7 +4,7 @@ Independent, public engineering case studies focused on technical decisions, qua
 
 ## Current status
 
-Documentation portfolio. Four bilingual, owner-authorized case studies cover storage persistence, editorial discovery, cloud cost governance and incremental software delivery. This repository contains no commercial application implementation.
+Documentation portfolio. Five bilingual, owner-authorized case studies cover storage persistence, editorial discovery, cloud cost governance, incremental software delivery and human-led AI governance. This repository contains no commercial application implementation.
 
 ## Scope
 
@@ -18,6 +18,7 @@ Case studies explain context, constraints, alternatives, decisions, evidence, an
 | 002 | When SEO Becomes an Engineering Problem | Angular SSR, discovery graphs, Firestore, QA | [English](case-studies/002-angular-ssr-seo/README.md) · [Português](case-studies/002-angular-ssr-seo/README.pt-BR.md) |
 | 003 | Building a Cloud FinOps Governance Framework | Cloud FinOps, reconciliation, observability, cost governance | [English](case-studies/003-cloud-finops/README.md) · [Português](case-studies/003-cloud-finops/README.pt-BR.md) |
 | 004 | Evolving a production SaaS while preserving legacy functionality | Software engineering, QA, release management, AI workflows, FinOps | [English](case-studies/004-saas-evolution/README.md) · [Português](case-studies/004-saas-evolution/README.pt-BR.md) |
+| 005 | Human-Led AI Engineering & Governance | AI coordination, context engineering, LLM quality assurance, human authorization | [English](case-studies/005-ai-governance/README.md) · [Português](case-studies/005-ai-governance/README.pt-BR.md) |
 
 ## Editorial format
 
