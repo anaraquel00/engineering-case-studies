@@ -45,6 +45,12 @@ A profundidade média caiu aproximadamente 54,2% nessa comparação. O registro 
 
 Uma análise amostral do acesso a dados no SSR identificou possível amplificação de leituras conforme o inventário cresce. A amostra não comprovou economia no faturamento, melhora de latência em relação ao baseline ou ausência de leituras redundantes. Melhora de indexação, posicionamento ou tráfego pelo Google não foi comprovada pelo grafo.
 
+## Exemplo público do produto
+
+A fundadora indicou este [log editorial público de 7 de dezembro de 2026](https://raquelsynths.com/log-reader/2026-12-07-log) como exemplo da experiência de leitura no site após a atualização de novembro. O leitor pode explorar a página e observar tags editoriais, artigos relacionados e navegação, quando disponíveis.
+
+O link é uma referência pública, não uma fixture de teste nem um novo resultado de qualificação. O HTML atual, a disponibilidade e a indexação não foram verificados independentemente nesta atualização editorial. A referência não comprova as métricas históricas do grafo nem melhora de indexação nos mecanismos de busca. O exemplo independente abaixo continua sendo sintético.
+
 ## Exemplo ilustrativo independente
 
 Considere um grafo sintético: Home aponta para Arquivo, Arquivo para Artigo A e Artigo A para Artigo B. Adicionar um link editorialmente relevante de Arquivo para Artigo B reduz o menor caminho de três para duas arestas. Uma busca em largura pode calcular essa métrica; outro teste deve verificar a presença do link no HTML SSR inicial.
