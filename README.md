@@ -4,11 +4,21 @@ Independent, public engineering case studies focused on technical decisions, qua
 
 ## Current status
 
-Repository foundation only. The repository currently contains governance and documentation files, with no application implementation or validated feature claims.
+Documentation portfolio. The first case study is a bilingual, owner-authorized account of an AI-assisted software release. This repository contains no commercial application implementation.
 
 ## Scope
 
-Planned case studies will explain context, constraints, alternatives, decisions, and independently verifiable evidence. This foundation contains no case studies or claims about production outcomes.
+Case studies explain context, constraints, alternatives, decisions, evidence, and limitations. Production outcomes reported by the owner are distinguished from independently reproducible demonstrations.
+
+## Case study index
+
+| ID | Study | Topics | Languages |
+| --- | --- | --- | --- |
+| 004 | Evolving a production SaaS while preserving legacy functionality | Software engineering, QA, release management, AI workflows, FinOps | [English](case-studies/004-saas-evolution/README.md) · [Português](case-studies/004-saas-evolution/README.pt-BR.md) |
+
+## Editorial format
+
+Each study lives under `case-studies/<id>-<topic>/` with an English `README.md` and, when available, a `README.pt-BR.md`. Include context, alternatives, decisions, evidence scope, limitations, and human/AI attribution. Use original, sanitized documentation and independently constructed illustrative examples. Internal evidence and commercial artifacts are not distributed here.
 
 ## Working principles
 
@@ -20,7 +30,7 @@ Case studies must use original diagrams and synthetic or publicly reusable data.
 
 ## Security and independence
 
-This project is independent of commercial RQS work. Never use proprietary RQS Studio code, production systems, real customer data, or credentials. Use synthetic data and independent implementations. See `SECURITY.md` and `AGENTS.md`.
+This portfolio is independent of commercial RQS work. Sanitized, owner-authorized narratives may discuss professional experience without distributing commercial implementation or internal evidence. Never use proprietary RQS Studio code, production systems, real customer data, or credentials. Use synthetic data and independent implementations. See `SECURITY.md` and `AGENTS.md`.
 
 ## Contributing
 
